@@ -1,0 +1,197 @@
+{
+  "config_loading": {
+    "speed_ms": 0.38,
+    "memory_mb": 75.23,
+    "memory_delta_mb": 70.45,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:17.286Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": -6.69,
+      "baseline_speed_ms": 0.38,
+      "baseline_memory_mb": 81.92
+    }
+  },
+  "constants_access": {
+    "speed_ms": 0.03,
+    "memory_mb": 77.51,
+    "memory_delta_mb": 2.26,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:19.977Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": 7.91,
+      "baseline_speed_ms": 0.03,
+      "baseline_memory_mb": 69.6
+    }
+  },
+  "client_initialization": {
+    "speed_ms": 0.67,
+    "memory_mb": 206.91,
+    "memory_delta_mb": 129.4,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:27.515Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.02,
+      "memory_change_mb": -7.14,
+      "baseline_speed_ms": 0.65,
+      "baseline_memory_mb": 214.05
+    }
+  },
+  "shutdown_preparation": {
+    "speed_ms": 0.03,
+    "memory_mb": 210.74,
+    "memory_delta_mb": 3.81,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:28.165Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": 6.59,
+      "baseline_speed_ms": 0.03,
+      "baseline_memory_mb": 204.15
+    }
+  },
+  "real_db_init": {
+    "speed_ms": 0.9,
+    "memory_mb": 209.21,
+    "memory_delta_mb": -1.56,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:29.054Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.05,
+      "memory_change_mb": -6.41,
+      "baseline_speed_ms": 0.85,
+      "baseline_memory_mb": 215.62
+    }
+  },
+  "real_db_operations": {
+    "speed_ms": 8.55,
+    "memory_mb": 196.16,
+    "memory_delta_mb": -13.05,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:46.097Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.08,
+      "memory_change_mb": 0.7,
+      "baseline_speed_ms": 8.47,
+      "baseline_memory_mb": 195.46
+    }
+  },
+  "permission_check": {
+    "speed_ms": 0,
+    "memory_mb": 195.38,
+    "memory_delta_mb": -0.81,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:46.105Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": -1.4,
+      "baseline_speed_ms": 0,
+      "baseline_memory_mb": 196.78
+    }
+  },
+  "admin_permission_check": {
+    "speed_ms": 0,
+    "memory_mb": 195.56,
+    "memory_delta_mb": 0.18,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:31:46.110Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": -1.23,
+      "baseline_speed_ms": 0,
+      "baseline_memory_mb": 196.79
+    }
+  },
+  "rate_limit_check": {
+    "speed_ms": 6.59,
+    "memory_mb": 196.71,
+    "memory_delta_mb": 1.11,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:32:53.784Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": -1.14,
+      "baseline_speed_ms": 6.59,
+      "baseline_memory_mb": 197.85
+    }
+  },
+  "rate_limit_cleanup": {
+    "speed_ms": 0.2,
+    "memory_mb": 197.7,
+    "memory_delta_mb": 0.98,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:32:54.184Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.03,
+      "memory_change_mb": -1.09,
+      "baseline_speed_ms": 0.17,
+      "baseline_memory_mb": 198.79
+    }
+  },
+  "command_parsing": {
+    "speed_ms": 0,
+    "memory_mb": 204.78,
+    "memory_delta_mb": 7.07,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:32:54.264Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0,
+      "memory_change_mb": 0.32,
+      "baseline_speed_ms": 0,
+      "baseline_memory_mb": 204.46
+    }
+  },
+  "plugin_loading": {
+    "speed_ms": 0.05,
+    "memory_mb": 204.06,
+    "memory_delta_mb": -0.72,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:32:54.520Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.01,
+      "memory_change_mb": 0.41,
+      "baseline_speed_ms": 0.04,
+      "baseline_memory_mb": 203.65
+    }
+  },
+  "audit_logging": {
+    "speed_ms": 184.05,
+    "memory_mb": 202.41,
+    "memory_delta_mb": -1.65,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:34:27.066Z",
+    "baseline_comparison": {
+      "speed_change_ms": -1.84,
+      "memory_change_mb": -1.17,
+      "baseline_speed_ms": 185.89,
+      "baseline_memory_mb": 203.58
+    }
+  },
+  "api_server_lifecycle": {
+    "speed_ms": 0.08,
+    "memory_mb": 202.94,
+    "memory_delta_mb": 0.53,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:34:27.139Z",
+    "baseline_comparison": {
+      "speed_change_ms": 0.03,
+      "memory_change_mb": -0.22,
+      "baseline_speed_ms": 0.05,
+      "baseline_memory_mb": 203.16
+    }
+  },
+  "docs_generation": {
+    "speed_ms": 24.96,
+    "memory_mb": 202.86,
+    "memory_delta_mb": -0.09,
+    "status": "pass",
+    "timestamp": "2025-09-03T20:34:40.117Z",
+    "baseline_comparison": {
+      "speed_change_ms": 4.15,
+      "memory_change_mb": 2.06,
+      "baseline_speed_ms": 20.81,
+      "baseline_memory_mb": 200.8
+    }
+  }
+}
